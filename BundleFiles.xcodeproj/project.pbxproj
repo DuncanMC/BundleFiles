@@ -13,6 +13,9 @@
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AEBC87122F806065002EFFBB /* BundleFiles */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFolders = (
+				Kaleidoscope_templates,
+			);
 			path = BundleFiles;
 			sourceTree = "<group>";
 		};
